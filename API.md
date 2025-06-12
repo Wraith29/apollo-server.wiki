@@ -96,27 +96,21 @@ In future versions, there may be some alternatives for this endpoint added which
 
 **Request**
 
-```
-ENDPOINT: /artist/update
-AUTHENTICATED: Yes
-METHOD: POST
-BODY: {
-  "artistId": "string"
-}
-```
+| Endpoint        | Method | Body                          | Authenticated      |
+| --------------- | ------ | ----------------------------- | ------------------ |
+| /artist/update  | POST   | `{"artistId": "artist_mbid"}` | :white_check_mark: |
 
 Apollo will find the artist in the database, and ensure that their Albums are up to date,
 and any genre tags they have are accurate.
 
 **Responses**
 
-
-> | Code | Body                            | Description                                    |
-> | ---- | ------------------------------- | ---------------------------------------------- |
-> | 202  | N/A                             | The artist was succesfully received.           |
-> | 400  | `{"err": "an error message"}`   | The request body was invalid.                  |
-> | 401  | `{"err": "an error message"}`   | Something went wrong when trying to authorize. |
-> | 500  | `{"err": "an error message"}`   | Something went wrong on the server side.       |
+| Code | Body                            | Description                                    |
+| ---- | ------------------------------- | ---------------------------------------------- |
+| 202  | N/A                             | The artist was succesfully received.           |
+| 400  | `{"err": "an error message"}`   | The request body was invalid.                  |
+| 401  | `{"err": "an error message"}`   | Something went wrong when trying to authorize. |
+| 500  | `{"err": "an error message"}`   | Something went wrong on the server side.       |
 
 ## Albums
 
@@ -124,15 +118,16 @@ and any genre tags they have are accurate.
 
 **Request**
 
-```
-ENDPOINT: /album/recommendation
-AUTHENTICATED: Yes
-METHOD: GET
-QUERY: {
-  "genres": "string,string",
-  "includeListened": "bool"
-}
-```
+| Endpoint              | Method | Authenticated      |
+| --------------------- | ------ | ------------------ |
+| /album/recommendation | GET    | :white_check_mark: |
+
+*Query Parameters*
+
+| Name            | Type            | Optional            |
+| --------------- | --------------- | ------------------- |
+| genres          | list of strings | :white_check_mark:  |
+| includeListened | boolean         | :white_check_mark: |
 
 Get an album recommended from your personal collection.
 
