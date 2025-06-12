@@ -17,12 +17,12 @@ Create a new user account
 
 **Responses**
 
-> | Code | Body                            | Description                                |
-> | ---- | ------------------------------- | ------------------------------------------ |
-> | 200  | `{"authToken": "a.jwt.token"}`  | The account has successfully been created. |
-> | 400  | `{"err": "an error message"}`   | The request was malformed or invalid.      |
-> | 409  | `{"err": "an error message"}`   | The username requested is already taken.   |
-> | 500  | `{"err": "an error message"}`   | Something went wrong on the server side.   |
+| Code | Body                            | Description                                |
+| ---- | ------------------------------- | ------------------------------------------ |
+| 200  | `{"authToken": "a.jwt.token"}`  | The account has successfully been created. |
+| 400  | `{"err": "an error message"}`   | The request was malformed or invalid.      |
+| 409  | `{"err": "an error message"}`   | The username requested is already taken.   |
+| 500  | `{"err": "an error message"}`   | Something went wrong on the server side.   |
 
 ### Logging into your account
 
@@ -36,12 +36,12 @@ Login to your existing account
 
 **Responses**
 
-> | Code | Body                            | Description                                    |
-> | ---- | ------------------------------- | ---------------------------------------------- |
-> | 200  | `{"authToken": "a.jwt.token"}`  | The account login was successful.              |
-> | 400  | `{"err": "an error message"}`   | The request was malformed or invalid.          |
-> | 401  | `{"err": "an error message"}`   | Something went wrong when trying to authorize. |
-> | 500  | `{"err": "an error message"}`   | Something went wrong on the server side.       |
+| Code | Body                            | Description                                    |
+| ---- | ------------------------------- | ---------------------------------------------- |
+| 200  | `{"authToken": "a.jwt.token"}`  | The account login was successful.              |
+| 400  | `{"err": "an error message"}`   | The request was malformed or invalid.          |
+| 401  | `{"err": "an error message"}`   | Something went wrong when trying to authorize. |
+| 500  | `{"err": "an error message"}`   | Something went wrong on the server side.       |
 
 ### Refreshing your Token
 
@@ -57,11 +57,11 @@ without them having to login again
 
 **Responses**
 
-> | Code | Body                            | Description                                    |
-> | ---- | ------------------------------- | ---------------------------------------------- |
-> | 200  | `{"authToken": "a.jwt.token"}`  | The account login was successful.              |
-> | 401  | `{"err": "an error message"}`   | Something went wrong when trying to authorize. |
-> | 500  | `{"err": "an error message"}`   | Something went wrong on the server side.       |
+| Code | Body                            | Description                                    |
+| ---- | ------------------------------- | ---------------------------------------------- |
+| 200  | `{"authToken": "a.jwt.token"}`  | The account login was successful.              |
+| 401  | `{"err": "an error message"}`   | Something went wrong when trying to authorize. |
+| 500  | `{"err": "an error message"}`   | Something went wrong on the server side.       |
 
 ## Artist
 
@@ -72,15 +72,6 @@ without them having to login again
 | Endpoint | Method | Body                               | Authenticated      |
 | -------- | ------ | ---------------------------------- | ------------------ |
 | /artist  | POST   | `{"artistName": "my_artist_name"}` | :white_check_mark: |
-
-```
-ENDPOINT: /artist
-AUTHENTICATED: Yes
-METHOD: POST
-BODY: {
-  "artistName": "My Artist Name"
-}
-```
 
 Apollo will go to [MusicBrainz](https://musicbrainz.org) and search for the given artist name,
 and then using [Levenshtein Distance](https://en.wikipedia.org/wiki/Levenshtein_distance),
@@ -94,12 +85,12 @@ In future versions, there may be some alternatives for this endpoint added which
 
 **Responses**
 
-> | Code | Body                            | Description                                    |
-> | ---- | ------------------------------- | ---------------------------------------------- |
-> | 202  | N/A                             | The artist was succesfully received.           |
-> | 400  | `{"err": "an error message"}`   | The request body was invalid.                  |
-> | 401  | `{"err": "an error message"}`   | Something went wrong when trying to authorize. |
-> | 500  | `{"err": "an error message"}`   | Something went wrong on the server side.       |
+| Code | Body                            | Description                                    |
+| ---- | ------------------------------- | ---------------------------------------------- |
+| 202  | N/A                             | The artist was succesfully received.           |
+| 400  | `{"err": "an error message"}`   | The request body was invalid.                  |
+| 401  | `{"err": "an error message"}`   | Something went wrong when trying to authorize. |
+| 500  | `{"err": "an error message"}`   | Something went wrong on the server side.       |
 
 ### Updating an Artists data
 
