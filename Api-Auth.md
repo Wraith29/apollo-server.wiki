@@ -1,7 +1,0 @@
-# Auth
-
-## Login
-
-## Register
-
-## Refresh
