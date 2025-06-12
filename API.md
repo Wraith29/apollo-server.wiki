@@ -11,7 +11,7 @@ or, if you already have a valid token, you can refresh the expiry with [Refresh]
 
 | Endpoint       | Method | Body                                                     | Authenticated |
 | -------------- | ------ | -------------------------------------------------------- | ------------- |
-| /auth/register | POST   | `{"username": "my_username", "password": "my_password"}` | - [ ]         |
+| /auth/register | POST   | `{"username": "my_username", "password": "my_password"}` | :x:           |
 
 Create a new user account
 
@@ -30,7 +30,7 @@ Create a new user account
 
 | Endpoint    | Method | Body                                                     | Authenticated |
 | ----------- | ------ | -------------------------------------------------------- | ------------- |
-| /auth/login | POST   | `{"username": "my_username", "password": "my_password"}` | [ ]           |
+| /auth/login | POST   | `{"username": "my_username", "password": "my_password"}` | :x:           |
 
 Login to your existing account
 
@@ -48,9 +48,9 @@ Login to your existing account
 **Request**
 
 
-| Endpoint      | Method | Body | Authenticated |
-| ------------- | ------ | ---- | ------------- |
-| /auth/refresh | GET    |      | [x]           |
+| Endpoint      | Method | Body | Authenticated      |
+| ------------- | ------ | ---- | ------------------ |
+| /auth/refresh | GET    |      | :heavy_check_mark: |
 
 Get a new token, the main purpose of this is to allow an Apollo client to refresh the users token 
 without them having to login again
