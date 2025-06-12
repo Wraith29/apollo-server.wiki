@@ -50,7 +50,7 @@ Login to your existing account
 
 | Endpoint      | Method | Body | Authenticated      |
 | ------------- | ------ | ---- | ------------------ |
-| /auth/refresh | GET    |      | :heavy_check_mark: |
+| /auth/refresh | GET    |      | :white_check_mark: |
 
 Get a new token, the main purpose of this is to allow an Apollo client to refresh the users token 
 without them having to login again
@@ -68,6 +68,10 @@ without them having to login again
 ### Adding a new Artist
 
 **Request**
+
+| Endpoint | Method | Body                               | Authenticated      |
+| -------- | ------ | ---------------------------------- | ------------------ |
+| /artist  | POST   | `{"artistName": "my_artist_name"}` | :white_check_mark: |
 
 ```
 ENDPOINT: /artist
