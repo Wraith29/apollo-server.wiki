@@ -8,4 +8,4 @@ Authentication in a request means adding the following header:
 "Authorization": "my-jwt-token"
 ```
 
-The JWT Tokens can be generated from the [Login](https://github.com/Wraith29/apollo-server/wiki/Api/auth#login), [Register]([Login](https://github.com/Wraith29/apollo-server/wiki/Api/auth#register), and [Refresh](https://github.com/Wraith29/apollo-server/wiki/Api/auth#refresh) endpoints.
+The JWT Tokens can be generated from the [Login](https://github.com/Wraith29/apollo-server/wiki/Api/auth#login), [Register(https://github.com/Wraith29/apollo-server/wiki/Api/auth#register), and [Refresh](https://github.com/Wraith29/apollo-server/wiki/Api/auth#refresh) endpoints.
