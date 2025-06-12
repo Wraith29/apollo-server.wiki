@@ -9,14 +9,9 @@ or, if you already have a valid token, you can refresh the expiry with [Refresh]
 
 **Request**
 
-```
-ENDPOINT: /auth/register
-METHOD: POST
-BODY: {
-  "username": "my_username",
-  "password": "my_password"
-}
-```
+| Endpoint       | Method | Body                                                     | Authenticated |
+| -------------- | ------ | -------------------------------------------------------- | ------------- |
+| /auth/register | POST   | `{"username": "my_username", "password": "my_password"}` | [ ]           |
 
 Create a new user account
 
@@ -33,14 +28,9 @@ Create a new user account
 
 **Request**
 
-```
-ENDPOINT: /auth/login
-METHOD: POST
-BODY: {
-  "username": "my_username",
-  "password": "my_password"
-}
-```
+| Endpoint    | Method | Body                                                     | Authenticated |
+| ----------- | ------ | -------------------------------------------------------- | ------------- |
+| /auth/login | POST   | `{"username": "my_username", "password": "my_password"}` | [ ]           |
 
 Login to your existing account
 
@@ -57,11 +47,10 @@ Login to your existing account
 
 **Request**
 
-```
-ENDPOINT: /auth/refresh
-AUTHENTICATED: Yes
-METHOD: GET
-```
+
+| Endpoint      | Method | Body | Authenticated |
+| ------------- | ------ | ---- | ------------- |
+| /auth/refresh | GET    |      | [x]           |
 
 Get a new token, the main purpose of this is to allow an Apollo client to refresh the users token 
 without them having to login again
