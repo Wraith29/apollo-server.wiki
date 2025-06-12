@@ -11,7 +11,7 @@ or, if you already have a valid token, you can refresh the expiry with [Refresh]
 
 | Endpoint       | Method | Body                                                     | Authenticated |
 | -------------- | ------ | -------------------------------------------------------- | ------------- |
-| /auth/register | POST   | `{"username": "my_username", "password": "my_password"}` | [ ]           |
+| /auth/register | POST   | `{"username": "my_username", "password": "my_password"}` | - [ ]         |
 
 Create a new user account
 
