@@ -48,9 +48,9 @@ Login to your existing account
 **Request**
 
 
-| Endpoint      | Method | Body | Authenticated      |
-| ------------- | ------ | ---- | ------------------ |
-| /auth/refresh | GET    |      | :white_check_mark: |
+| Endpoint      | Method | Authenticated      |
+| ------------- | ------ | ------------------ |
+| /auth/refresh | GET    | :white_check_mark: |
 
 Get a new token, the main purpose of this is to allow an Apollo client to refresh the users token 
 without them having to login again
