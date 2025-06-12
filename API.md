@@ -1,5 +1,3 @@
-# Api
-
 ## Authentication / Authorization
 
 Authenticated requests require that the `Authorization` header be present, with a valid JWT token as the value.
